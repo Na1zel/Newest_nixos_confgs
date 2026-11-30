@@ -81,10 +81,12 @@
          }
 
          {
-          name = "GithubProjects";
+          name = "Usefullstuff";
           toolbar = true;
           bookmarks = [
-            { name = "GuideForEverething";          url = "https://github.com/fmhy/FMHY/wiki"; }
+            { name = "GuideForEverething";    url = "https://github.com/fmhy/FMHY/wiki/"; }
+            { name = "FMHY";                  url = "https://fmhy.net/"; }
+            { name = "download lossless music";                  url = https://rentry.co/wheredownloadmusic/"; }
           ];
          }
 
