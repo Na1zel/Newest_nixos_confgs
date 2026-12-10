@@ -105,6 +105,7 @@
             name = "Other";
             toolbar = true;
             bookmarks = [
+              { name = "MangaDex";          url = "https://mangadex.org/"; }
               { name = "Internet-Archive";  url = "https://archive.org/"; }
               { name = "ArchiveOS";         url = "https://archiveos.org/"; }
               { name = "Aero-Archive";      url = "https://frutigeraeroarchive.org/"; }
@@ -149,7 +150,7 @@
         "full-screen-api.warning.timeout"         = 0;
         "browser.translations.automaticallyPopup" = false;
 
-        # Восстанавливать вкладки предыдущей сессии
+        # don't close browser tabs
         "browser.startup.page" = 3;
 
         # Firefox (Sync/FxA) + VPN
@@ -161,7 +162,7 @@
         "privacy.trackingprotection.allow_list.baseline.enabled" = true;
         "privacy.globalprivacycontrol.enabled" = true;
 
-        # Пароли, платёжные данные, адреса
+        # Passwords, payment methods, adresses
         "signon.rememberSignons" = false;
         "signon.autofillForms" = false;
         "signon.generation.enabled" = false;
@@ -169,14 +170,14 @@
         "extensions.formautofill.creditCards.enabled" = false;
         "extensions.formautofill.addresses.enabled" = false;
 
-        # Firefox Home: без Shortcuts, Weather и спонсорского контента
+        # Firefox Home: without Shortcuts, Weather and sponsor content
         "browser.newtabpage.activity-stream.feeds.topsites" = false;
         "browser.newtabpage.activity-stream.showWeather" = false;
         "browser.newtabpage.activity-stream.showSponsoredTopSites" = false;
         "browser.newtabpage.activity-stream.showSponsored" = false;
         "browser.newtabpage.activity-stream.showSponsoredCheckboxes" = false;
 
-        # Полностью отключить сбор данных Mozilla
+        # reporting Mozilla
         "datareporting.healthreport.uploadEnabled" = false;
         "datareporting.usage.uploadEnabled" = false;
         "browser.discovery.enabled" = false;
@@ -184,7 +185,7 @@
         "app.normandy.enabled" = false;
         "browser.crashReports.unsubmittedCheck.autoSubmit2" = false;
 
-        # Firefox Suggest выкл
+        # Firefox Suggest turned off
         "browser.urlbar.quicksuggest.enabled" = false;
         "browser.urlbar.quicksuggest.online.enabled" = false;
         "browser.urlbar.quicksuggest.remoteSettings.enabled" = false;
@@ -194,7 +195,7 @@
         "browser.newtabpage.activity-stream.asrouter.userprefs.cfr.addons" = false;
         "browser.newtabpage.activity-stream.asrouter.userprefs.cfr.features" = false;
 
-        # Остальное
+        # other
         "browser.urlbar.suggest.history" = false;
         "browser.urlbar.suggest.bookmark" = false;
         "browser.urlbar.suggest.openpage" = false;
@@ -203,7 +204,7 @@
         "browser.urlbar.suggest.engines" = false;
         "browser.urlbar.suggest.quickactions" = false;
 
-        # Доп. типы подсказок
+        # other themes and suggestions
         "browser.urlbar.suggest.trending" = false;
         "browser.urlbar.suggest.weather" = false;
         "browser.urlbar.suggest.addons" = false;
